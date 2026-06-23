@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+~$*
+submission_package/
+LAB19_Submission.zip
+data/extractions.jsonl
+data/extractions_valid.jsonl
+outputs/_eval_smoke*

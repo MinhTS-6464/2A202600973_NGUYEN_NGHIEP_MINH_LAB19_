@@ -1,0 +1,202 @@
+[
+  {
+    "id": "q01",
+    "category": "factual",
+    "question": "How does charging infrastructure affect electric vehicle adoption?",
+    "expected_points": [
+      "Greater charging availability encourages EV adoption.",
+      "Insufficient public charging and range anxiety discourage buyers.",
+      "Charging convenience and network reliability matter to consumers."
+    ]
+  },
+  {
+    "id": "q02",
+    "category": "factual",
+    "question": "What market share did Tesla hold in the U.S. EV market in Q1 2024, and how had it changed from one year earlier?",
+    "expected_points": [
+      "Tesla held 51.3% in Q1 2024.",
+      "Its share declined from 61.7% one year earlier."
+    ]
+  },
+  {
+    "id": "q03",
+    "category": "factual",
+    "question": "What incentives or policies support electric vehicle purchases in the United States?",
+    "expected_points": [
+      "Federal clean vehicle tax credits or the $7,500 incentive.",
+      "State, city, or utility incentives may also support purchases.",
+      "The Inflation Reduction Act is relevant."
+    ]
+  },
+  {
+    "id": "q04",
+    "category": "factual",
+    "question": "What concerns do prospective EV buyers have about battery range and charging?",
+    "expected_points": [
+      "Charging availability and convenience are concerns.",
+      "Battery capacity and driving range are concerns.",
+      "Some buyers want more than 310 miles or prefer at least 400 miles."
+    ]
+  },
+  {
+    "id": "q05",
+    "category": "factual",
+    "question": "What financial results and delivery figures were reported for ZEEKR in the first quarter of 2024?",
+    "expected_points": [
+      "ZEEKR delivered 33,059 vehicles.",
+      "Vehicle sales revenue was about RMB8,174.1 million.",
+      "The figures refer to Q1 2024."
+    ]
+  },
+  {
+    "id": "q06",
+    "category": "comparison",
+    "question": "Compare electric vehicle adoption in U.S. states with and without zero-emission vehicle regulations.",
+    "expected_points": [
+      "States with ZEV regulations had about 5% EV share.",
+      "States without them averaged about 1.3%.",
+      "Regulated states had more EV models available."
+    ]
+  },
+  {
+    "id": "q07",
+    "category": "comparison",
+    "question": "Compare the roles of Tesla and BYD in the global electric vehicle market.",
+    "expected_points": [
+      "Both are major EV manufacturers and competitors.",
+      "Tesla has historically led important EV markets.",
+      "BYD has strong growth, manufacturing scale, and a major China/global role."
+    ]
+  },
+  {
+    "id": "q08",
+    "category": "comparison",
+    "question": "How do consumer attitudes toward EV charging differ between current EV owners and prospective buyers?",
+    "expected_points": [
+      "Current owners report dissatisfaction with existing infrastructure.",
+      "Prospective buyers worry about availability, convenience, and future capacity.",
+      "Both groups see charging infrastructure as insufficient or risky."
+    ]
+  },
+  {
+    "id": "q09",
+    "category": "comparison",
+    "question": "Compare recent EV sales trends for Tesla with those of other automakers in the United States.",
+    "expected_points": [
+      "Tesla sales or market share declined in Q1 2024.",
+      "Several other brands recorded strong year-over-year growth.",
+      "Examples include Ford, BMW, Cadillac, Hyundai, Kia, Mercedes, or Rivian."
+    ]
+  },
+  {
+    "id": "q10",
+    "category": "comparison",
+    "question": "How do public charging availability and home charging availability create different barriers to EV adoption?",
+    "expected_points": [
+      "Public charging is considered insufficient and inconvenient.",
+      "Many current owners can charge at home.",
+      "A substantial share of non-owners cannot charge at home, increasing dependence on public networks."
+    ]
+  },
+  {
+    "id": "q11",
+    "category": "multi_hop",
+    "question": "How are government policy, charging investment, and EV adoption connected in the United States?",
+    "expected_points": [
+      "Government policy provides funding or incentives.",
+      "Funding supports charging-network expansion.",
+      "Better charging infrastructure reduces barriers and supports EV adoption."
+    ]
+  },
+  {
+    "id": "q12",
+    "category": "multi_hop",
+    "question": "How can battery technology improvements influence both EV prices and consumer adoption?",
+    "expected_points": [
+      "Improved technology and scale can lower battery costs.",
+      "Lower battery costs can reduce vehicle prices or ownership costs.",
+      "Better capacity or range can reduce consumer hesitation and support adoption."
+    ]
+  },
+  {
+    "id": "q13",
+    "category": "multi_hop",
+    "question": "How are China, BYD, and Tesla connected through competition and electric vehicle market growth?",
+    "expected_points": [
+      "China is a major EV market and manufacturing base.",
+      "BYD is a major Chinese EV producer with strong growth.",
+      "BYD competes with Tesla in the EV market."
+    ]
+  },
+  {
+    "id": "q14",
+    "category": "multi_hop",
+    "question": "How do lower EV prices, government incentives, and leasing affect U.S. electric vehicle demand?",
+    "expected_points": [
+      "Automakers lowered EV prices.",
+      "Government incentives reduce effective purchase cost.",
+      "Leasing can make the full incentive accessible.",
+      "These measures support demand, although lower prices did not always produce higher volume."
+    ]
+  },
+  {
+    "id": "q15",
+    "category": "multi_hop",
+    "question": "How do charging infrastructure, battery range, and consumer sentiment jointly affect the EV market?",
+    "expected_points": [
+      "Weak charging infrastructure causes concern or dissatisfaction.",
+      "Range and battery-capacity concerns delay purchases.",
+      "Together they can slow EV adoption and sales."
+    ]
+  },
+  {
+    "id": "q16",
+    "category": "sentiment",
+    "question": "What evidence indicates mixed or negative consumer sentiment toward electric vehicles in the United States?",
+    "expected_points": [
+      "Concerns include charging availability, range, price, and convenience.",
+      "Many respondents view current charging infrastructure as insufficient.",
+      "Some consumers remain hesitant to purchase an EV."
+    ]
+  },
+  {
+    "id": "q17",
+    "category": "sentiment",
+    "question": "What evidence indicates positive momentum in the U.S. electric vehicle market despite slower growth?",
+    "expected_points": [
+      "Annual EV sales were still growing.",
+      "Several automakers achieved strong sales increases.",
+      "More products, incentives, inventory, leasing, or infrastructure may support future growth."
+    ]
+  },
+  {
+    "id": "q18",
+    "category": "sentiment",
+    "question": "What factors shape investor sentiment toward electric vehicle companies?",
+    "expected_points": [
+      "Sales growth and market share matter.",
+      "Revenue, losses, margins, or cash position matter.",
+      "Competition, policy, technology investment, and demand outlook also matter."
+    ]
+  },
+  {
+    "id": "q19",
+    "category": "sentiment",
+    "question": "Why might sentiment toward Tesla differ from sentiment toward newer EV companies such as Rivian, Polestar, or VinFast?",
+    "expected_points": [
+      "Tesla has greater scale and market presence.",
+      "Newer firms may face losses, negative margins, funding needs, or production challenges.",
+      "Tesla also faces slowing growth and increasing competition."
+    ]
+  },
+  {
+    "id": "q20",
+    "category": "sentiment",
+    "question": "What combination of market, policy, and infrastructure signals suggests the future U.S. EV outlook is uncertain but still growing?",
+    "expected_points": [
+      "Sales growth has slowed but remains positive over longer periods.",
+      "Policy incentives and charging investment support expansion.",
+      "Consumer concerns, infrastructure gaps, and uneven company performance create uncertainty."
+    ]
+  }
+]

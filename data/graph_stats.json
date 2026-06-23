@@ -1,0 +1,502 @@
+{
+  "node_count": 4926,
+  "edge_count": 3713,
+  "self_loop_count": 0,
+  "isolate_count": 0,
+  "connected_node_count": 4926,
+  "weak_component_count": 1330,
+  "largest_weak_component_size": 1294,
+  "density": 0.0001530468188066635,
+  "average_degree": 1.5075111652456354,
+  "node_types": {
+    "COMPANY": 325,
+    "DATE": 80,
+    "FINANCIAL_METRIC": 458,
+    "LOCATION": 148,
+    "MARKET_CONCEPT": 1779,
+    "MARKET_METRIC": 992,
+    "ORGANIZATION": 251,
+    "PERSON": 88,
+    "POLICY": 335,
+    "PRODUCT": 271,
+    "TECHNOLOGY": 199
+  },
+  "edge_predicates": {
+    "AFFECTS": 1049,
+    "COMPETES_WITH": 68,
+    "DECREASES": 64,
+    "DEVELOPS": 383,
+    "HAS_AVAILABILITY": 187,
+    "HAS_CHARGING_DENSITY": 3,
+    "HAS_CONCERN": 205,
+    "HAS_GROWTH_RATE": 311,
+    "HAS_INCENTIVE": 39,
+    "HAS_MARKET_SHARE": 407,
+    "HAS_SENTIMENT": 121,
+    "INCREASES": 16,
+    "INVESTS_IN": 177,
+    "LOCATED_IN": 54,
+    "MANUFACTURES": 86,
+    "OPERATES_IN": 12,
+    "REGULATED_BY": 80,
+    "REPORTED_DELIVERIES": 62,
+    "REPORTED_REVENUE": 136,
+    "REPORTED_SALES": 26,
+    "REQUIRES": 71,
+    "SUPPORTED_BY": 133,
+    "USES": 23
+  },
+  "top_nodes_by_degree": [
+    {
+      "entity_id": "location:china",
+      "name": "China",
+      "entity_type": "LOCATION",
+      "degree": 231,
+      "in_degree": 21,
+      "out_degree": 210,
+      "mention_count": 283
+    },
+    {
+      "entity_id": "company:byd",
+      "name": "BYD",
+      "entity_type": "COMPANY",
+      "degree": 113,
+      "in_degree": 3,
+      "out_degree": 110,
+      "mention_count": 144
+    },
+    {
+      "entity_id": "company:tesla",
+      "name": "Tesla",
+      "entity_type": "COMPANY",
+      "degree": 112,
+      "in_degree": 14,
+      "out_degree": 98,
+      "mention_count": 136
+    },
+    {
+      "entity_id": "location:united_states",
+      "name": "United States",
+      "entity_type": "LOCATION",
+      "degree": 71,
+      "in_degree": 6,
+      "out_degree": 65,
+      "mention_count": 79
+    },
+    {
+      "entity_id": "company:polestar",
+      "name": "Polestar",
+      "entity_type": "COMPANY",
+      "degree": 70,
+      "in_degree": 4,
+      "out_degree": 66,
+      "mention_count": 72
+    },
+    {
+      "entity_id": "product:electric_vehicles",
+      "name": "electric vehicles",
+      "entity_type": "PRODUCT",
+      "degree": 67,
+      "in_degree": 18,
+      "out_degree": 49,
+      "mention_count": 76
+    },
+    {
+      "entity_id": "company:ree_automotive",
+      "name": "REE Automotive",
+      "entity_type": "COMPANY",
+      "degree": 48,
+      "in_degree": 0,
+      "out_degree": 48,
+      "mention_count": 48
+    },
+    {
+      "entity_id": "company:vin_fast",
+      "name": "VinFast",
+      "entity_type": "COMPANY",
+      "degree": 45,
+      "in_degree": 0,
+      "out_degree": 45,
+      "mention_count": 45
+    },
+    {
+      "entity_id": "company:li_auto",
+      "name": "Li Auto",
+      "entity_type": "COMPANY",
+      "degree": 33,
+      "in_degree": 1,
+      "out_degree": 32,
+      "mention_count": 47
+    },
+    {
+      "entity_id": "company:volkswagen",
+      "name": "Volkswagen",
+      "entity_type": "COMPANY",
+      "degree": 28,
+      "in_degree": 2,
+      "out_degree": 26,
+      "mention_count": 31
+    },
+    {
+      "entity_id": "location:united_kingdom",
+      "name": "United Kingdom",
+      "entity_type": "LOCATION",
+      "degree": 27,
+      "in_degree": 3,
+      "out_degree": 24,
+      "mention_count": 32
+    },
+    {
+      "entity_id": "company:ford",
+      "name": "Ford",
+      "entity_type": "COMPANY",
+      "degree": 26,
+      "in_degree": 1,
+      "out_degree": 25,
+      "mention_count": 26
+    },
+    {
+      "entity_id": "person:joe_biden",
+      "name": "Joe Biden",
+      "entity_type": "PERSON",
+      "degree": 26,
+      "in_degree": 2,
+      "out_degree": 24,
+      "mention_count": 28
+    },
+    {
+      "entity_id": "company:general_motors",
+      "name": "General Motors",
+      "entity_type": "COMPANY",
+      "degree": 25,
+      "in_degree": 1,
+      "out_degree": 24,
+      "mention_count": 27
+    },
+    {
+      "entity_id": "location:germany",
+      "name": "Germany",
+      "entity_type": "LOCATION",
+      "degree": 25,
+      "in_degree": 2,
+      "out_degree": 23,
+      "mention_count": 32
+    },
+    {
+      "entity_id": "company:nio",
+      "name": "NIO",
+      "entity_type": "COMPANY",
+      "degree": 23,
+      "in_degree": 2,
+      "out_degree": 21,
+      "mention_count": 32
+    },
+    {
+      "entity_id": "company:nikola",
+      "name": "Nikola",
+      "entity_type": "COMPANY",
+      "degree": 19,
+      "in_degree": 0,
+      "out_degree": 19,
+      "mention_count": 20
+    },
+    {
+      "entity_id": "organization:chinese_government",
+      "name": "Chinese government",
+      "entity_type": "ORGANIZATION",
+      "degree": 19,
+      "in_degree": 0,
+      "out_degree": 19,
+      "mention_count": 22
+    },
+    {
+      "entity_id": "organization:biden_administration",
+      "name": "Biden administration",
+      "entity_type": "ORGANIZATION",
+      "degree": 18,
+      "in_degree": 0,
+      "out_degree": 18,
+      "mention_count": 20
+    },
+    {
+      "entity_id": "company:catl",
+      "name": "CATL",
+      "entity_type": "COMPANY",
+      "degree": 16,
+      "in_degree": 3,
+      "out_degree": 13,
+      "mention_count": 19
+    },
+    {
+      "entity_id": "market_concept:covid_19",
+      "name": "COVID-19",
+      "entity_type": "MARKET_CONCEPT",
+      "degree": 16,
+      "in_degree": 0,
+      "out_degree": 16,
+      "mention_count": 19
+    },
+    {
+      "entity_id": "company:zeekr",
+      "name": "ZEEKR",
+      "entity_type": "COMPANY",
+      "degree": 15,
+      "in_degree": 0,
+      "out_degree": 15,
+      "mention_count": 15
+    },
+    {
+      "entity_id": "policy:inflation_reduction_act",
+      "name": "Inflation Reduction Act",
+      "entity_type": "POLICY",
+      "degree": 15,
+      "in_degree": 1,
+      "out_degree": 14,
+      "mention_count": 16
+    },
+    {
+      "entity_id": "person:elon_musk",
+      "name": "Elon Musk",
+      "entity_type": "PERSON",
+      "degree": 14,
+      "in_degree": 0,
+      "out_degree": 14,
+      "mention_count": 14
+    },
+    {
+      "entity_id": "person:xi_jinping",
+      "name": "Xi Jinping",
+      "entity_type": "PERSON",
+      "degree": 13,
+      "in_degree": 4,
+      "out_degree": 9,
+      "mention_count": 14
+    },
+    {
+      "entity_id": "company:nvidia",
+      "name": "NVIDIA",
+      "entity_type": "COMPANY",
+      "degree": 12,
+      "in_degree": 0,
+      "out_degree": 12,
+      "mention_count": 14
+    },
+    {
+      "entity_id": "company:xpeng",
+      "name": "XPeng",
+      "entity_type": "COMPANY",
+      "degree": 12,
+      "in_degree": 3,
+      "out_degree": 9,
+      "mention_count": 15
+    },
+    {
+      "entity_id": "location:japan",
+      "name": "Japan",
+      "entity_type": "LOCATION",
+      "degree": 12,
+      "in_degree": 2,
+      "out_degree": 10,
+      "mention_count": 13
+    },
+    {
+      "entity_id": "company:chinese_companies",
+      "name": "Chinese companies",
+      "entity_type": "COMPANY",
+      "degree": 11,
+      "in_degree": 1,
+      "out_degree": 10,
+      "mention_count": 13
+    },
+    {
+      "entity_id": "company:mercedes_benz_group_ag",
+      "name": "Mercedes-Benz Group AG",
+      "entity_type": "COMPANY",
+      "degree": 11,
+      "in_degree": 0,
+      "out_degree": 11,
+      "mention_count": 11
+    },
+    {
+      "entity_id": "company:xiaomi",
+      "name": "Xiaomi",
+      "entity_type": "COMPANY",
+      "degree": 11,
+      "in_degree": 0,
+      "out_degree": 11,
+      "mention_count": 13
+    },
+    {
+      "entity_id": "location:beijing",
+      "name": "Beijing",
+      "entity_type": "LOCATION",
+      "degree": 11,
+      "in_degree": 7,
+      "out_degree": 4,
+      "mention_count": 14
+    },
+    {
+      "entity_id": "policy:brexit",
+      "name": "Brexit",
+      "entity_type": "POLICY",
+      "degree": 11,
+      "in_degree": 0,
+      "out_degree": 11,
+      "mention_count": 14
+    },
+    {
+      "entity_id": "company:bmw",
+      "name": "BMW",
+      "entity_type": "COMPANY",
+      "degree": 10,
+      "in_degree": 2,
+      "out_degree": 8,
+      "mention_count": 11
+    },
+    {
+      "entity_id": "company:chinese_firms",
+      "name": "Chinese firms",
+      "entity_type": "COMPANY",
+      "degree": 10,
+      "in_degree": 1,
+      "out_degree": 9,
+      "mention_count": 12
+    },
+    {
+      "entity_id": "company:mercedes_benz",
+      "name": "Mercedes-Benz",
+      "entity_type": "COMPANY",
+      "degree": 10,
+      "in_degree": 1,
+      "out_degree": 9,
+      "mention_count": 11
+    },
+    {
+      "entity_id": "person:janet_yellen",
+      "name": "Janet Yellen",
+      "entity_type": "PERSON",
+      "degree": 10,
+      "in_degree": 1,
+      "out_degree": 9,
+      "mention_count": 10
+    },
+    {
+      "entity_id": "technology:battery_manufacturing",
+      "name": "battery manufacturing",
+      "entity_type": "TECHNOLOGY",
+      "degree": 10,
+      "in_degree": 2,
+      "out_degree": 8,
+      "mention_count": 10
+    },
+    {
+      "entity_id": "location:europe",
+      "name": "Europe",
+      "entity_type": "LOCATION",
+      "degree": 9,
+      "in_degree": 1,
+      "out_degree": 8,
+      "mention_count": 11
+    },
+    {
+      "entity_id": "organization:united_states",
+      "name": "United States",
+      "entity_type": "ORGANIZATION",
+      "degree": 9,
+      "in_degree": 0,
+      "out_degree": 9,
+      "mention_count": 9
+    },
+    {
+      "entity_id": "company:chinese_ev_companies",
+      "name": "Chinese EV companies",
+      "entity_type": "COMPANY",
+      "degree": 8,
+      "in_degree": 0,
+      "out_degree": 8,
+      "mention_count": 8
+    },
+    {
+      "entity_id": "company:",
+      "name": "the Company",
+      "entity_type": "COMPANY",
+      "degree": 8,
+      "in_degree": 0,
+      "out_degree": 8,
+      "mention_count": 8
+    },
+    {
+      "entity_id": "market_concept:charging_infrastructure",
+      "name": "charging infrastructure",
+      "entity_type": "MARKET_CONCEPT",
+      "degree": 8,
+      "in_degree": 0,
+      "out_degree": 8,
+      "mention_count": 9
+    },
+    {
+      "entity_id": "market_metric:used_vehicle_sales_index",
+      "name": "used-vehicle sales index",
+      "entity_type": "MARKET_METRIC",
+      "degree": 8,
+      "in_degree": 0,
+      "out_degree": 8,
+      "mention_count": 8
+    },
+    {
+      "entity_id": "organization:china_government",
+      "name": "China's government",
+      "entity_type": "ORGANIZATION",
+      "degree": 8,
+      "in_degree": 0,
+      "out_degree": 8,
+      "mention_count": 9
+    },
+    {
+      "entity_id": "organization:chinese_institutions",
+      "name": "Chinese institutions",
+      "entity_type": "ORGANIZATION",
+      "degree": 8,
+      "in_degree": 0,
+      "out_degree": 8,
+      "mention_count": 9
+    },
+    {
+      "entity_id": "organization:european_union",
+      "name": "European Union",
+      "entity_type": "ORGANIZATION",
+      "degree": 8,
+      "in_degree": 0,
+      "out_degree": 8,
+      "mention_count": 11
+    },
+    {
+      "entity_id": "person:antony_blinken",
+      "name": "Antony Blinken",
+      "entity_type": "PERSON",
+      "degree": 8,
+      "in_degree": 0,
+      "out_degree": 8,
+      "mention_count": 8
+    },
+    {
+      "entity_id": "person:wang_yi",
+      "name": "Wang Yi",
+      "entity_type": "PERSON",
+      "degree": 8,
+      "in_degree": 1,
+      "out_degree": 7,
+      "mention_count": 8
+    },
+    {
+      "entity_id": "policy:entity_list",
+      "name": "Entity List",
+      "entity_type": "POLICY",
+      "degree": 8,
+      "in_degree": 6,
+      "out_degree": 2,
+      "mention_count": 8
+    }
+  ],
+  "largest_component_average_clustering": 0.003923962785462551
+}
